@@ -1,0 +1,65 @@
+{
+  "description": "Deliberately broken package — QA must fail",
+  "package": {
+    "id": "pkg_broken_001",
+    "brief": {
+      "topic": "Broken test package",
+      "productMode": "named_reference",
+      "productName": "TestProduct",
+      "targetFormat": "contact_sheet_16_9",
+      "durationSec": 15,
+      "frameCount": 10,
+      "stylePreset": "realistic_ugc_ad",
+      "operatorLanguage": "en",
+      "sheetLanguage": "en"
+    },
+    "plan": {
+      "title": "BROKEN TEST",
+      "subtitle": "Test",
+      "narrativeArc": "Test arc",
+      "stylePreset": "realistic_ugc_ad",
+      "character": null,
+      "setting": "Test setting",
+      "productHandling": "Test",
+      "legendIcons": [],
+      "frameFlow": [],
+      "assumptions": [],
+      "openQuestions": [],
+      "riskFlags": []
+    },
+    "frames": [
+      {
+        "index": 1,
+        "label": "F1",
+        "durationSec": 2.0,
+        "caption": "Opening",
+        "iconRefs": [],
+        "shotType": "wide",
+        "subject": "Setting",
+        "action": "Establish",
+        "composition": "Wide",
+        "camera": "Standard",
+        "lighting": "Natural",
+        "productPresence": "none"
+      }
+    ],
+    "contactSheetPrompt": "This is a Pixar style animation with award-winning clinically proven product formula",
+    "qaReport": {
+      "passed": true,
+      "score": 100,
+      "errors": [],
+      "warnings": [],
+      "suggestions": []
+    },
+    "usageNotes": [],
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  "expectedFailures": [
+    "STR_FRAME_COUNT",
+    "STR_FRAME_DURATION",
+    "PROD_MISSING_REFERENCE",
+    "PROD_PRODUCT_ABSENT",
+    "IP_DIRECT_STUDIO_REF",
+    "PROD_INVENTED_CLAIMS"
+  ]
+}

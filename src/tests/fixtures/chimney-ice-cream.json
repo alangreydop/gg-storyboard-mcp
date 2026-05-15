@@ -1,0 +1,23 @@
+{
+  "description": "Chimney cake ice cream — small female hand, realistic UGC, 15s, vertical Reels",
+  "rawBrief": "Necesito un storyboard para una campaña de un helado tipo chimney cake, estilo UGC realista, 15 segundos, producto con referencia, mano femenina pequeña, formato vertical para Reels.",
+  "expectedBrief": {
+    "productMode": "named_reference",
+    "targetFormat": "vertical_9_16",
+    "durationSec": 15,
+    "frameCount": 10,
+    "stylePreset": "realistic_ugc_ad",
+    "platform": "instagram_reels",
+    "sheetLanguage": "en"
+  },
+  "expectedQA": {
+    "passed": true,
+    "minScore": 70
+  },
+  "validations": [
+    "Product appears in at least 2 frames as hero/held",
+    "Small female hand scale constraint present",
+    "Reference placeholder [REFERENCE IMAGE OF PRODUCT] in prompt",
+    "No invented product claims"
+  ]
+}
