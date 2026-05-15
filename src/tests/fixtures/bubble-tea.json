@@ -1,0 +1,19 @@
+{
+  "description": "Bubble tea tilted cup — liquid physics, tapioca gravity, multi-unit variation",
+  "rawBrief": "Bubble tea con vaso inclinado, capas visibles, tapioca pearls, ambiente lifestyle, vertical para TikTok, producto con referencia BubbleCo, mano femenina pequeña",
+  "expectedBrief": {
+    "productMode": "named_reference",
+    "targetFormat": "vertical_9_16",
+    "platform": "tiktok",
+    "stylePreset": "realistic_ugc_ad"
+  },
+  "expectedRiskFlags": [
+    "RISK_LIQUID_TILT"
+  ],
+  "validations": [
+    "Gravity-level liquid surface rule applied",
+    "Tapioca follows gravity in physics notes",
+    "Multi-unit variation rule present if multiple cups",
+    "Small female hand scale constraint"
+  ]
+}

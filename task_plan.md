@@ -4,9 +4,9 @@
 **Design doc:** `/Users/alangreydop/Desktop/gg_storyboard_mcp_design.md`  
 **PRD:** `~/.claude/PRPs/prds/gg-storyboard-mcp.prd.md`
 
-## Current Phase: MVP 0
+## Current Phase: MVP 2
 
-### Phase 0 — Skeleton [in_progress]
+### Phase 0 — Skeleton [complete]
 
 - [x] Create project directory
 - [ ] package.json
@@ -31,7 +31,7 @@
 - [ ] src/prompts/registry.ts + 4 prompt files
 - [ ] npm install + npm run build passes
 
-### Phase 1 — Prompt Compiler [not_started]
+### Phase 1 — Prompt Compiler [complete]
 
 - [ ] src/engine/brief-normalizer.ts
 - [ ] src/engine/narrative-planner.ts

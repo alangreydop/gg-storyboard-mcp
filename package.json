@@ -2,12 +2,24 @@
   "name": "gg-storyboard-mcp",
   "version": "0.1.0",
   "description": "MCP server for product campaign storyboard planning, contact sheet prompt generation, video prompt adaptation, and QA checks for food, beverage and product visual content.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "type": "module",
   "bin": {
     "gg-storyboard-mcp": "./build/index.js"
   },
+  "files": [
+    "build/**/*.js",
+    "build/**/*.d.ts",
+    "build/**/*.md",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "tsc && chmod 755 build/index.js",
+    "build": "tsc && node scripts/copy-assets.mjs && chmod 755 build/index.js",
     "dev": "tsx src/index.ts",
     "test": "vitest run",
     "test:watch": "vitest",

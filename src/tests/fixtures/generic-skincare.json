@@ -1,0 +1,15 @@
+{
+  "description": "Generic skincare claymation — no product real, claymation style, 10 frames",
+  "rawBrief": "Storyboard para producto skincare estilo claymation, sin producto real, 15s 10 frames contact sheet horizontal",
+  "expectedBrief": {
+    "productMode": "generic",
+    "stylePreset": "claymation",
+    "targetFormat": "contact_sheet_16_9"
+  },
+  "validations": [
+    "Claymation visual phrasing present",
+    "10 frames exactly",
+    "Standard contact sheet layout",
+    "No reference placeholder needed"
+  ]
+}

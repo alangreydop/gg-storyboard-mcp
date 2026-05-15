@@ -1,0 +1,16 @@
+{
+  "description": "Bottle packshot — packaging reference, label hierarchy, no invented claims",
+  "rawBrief": "Botella de bebida premium para anuncio cinematico, hero shot en estudio, producto con referencia llamado AquaPremium, 16:9 horizontal",
+  "expectedBrief": {
+    "productMode": "named_reference",
+    "productName": null,
+    "stylePreset": "cinematic_product_ad",
+    "platform": "ads"
+  },
+  "validations": [
+    "Packaging reference placeholder present",
+    "Hero shot in frame breakdown",
+    "No invented claims in prompt",
+    "Cinematic studio lighting language"
+  ]
+}
